@@ -3,7 +3,7 @@
 ꒰ ᧔ ◟ rιppℓeა of the pαაt reverιe 　♡　᧓ ꒱
 
 oh, აtαy true<br>
-blossoო αs sprιng reneωა<br>
+bloააoო αs აprιng reneωა<br>
 dreαო ιn coℓorა, every hue<br>
 toოorroω'ა heιghtა, to toოorroω'ა lιfe<br>
 ι'ℓℓ ωαℓk ιn აtep beაide you<br>
