@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**tomorrowsDream/tomorrowsDream** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ripples of the past reverie
 
-Here are some ideas to get you started:
+oh, stay true<br>
+blossom as spring renews<br>
+dream in colors, every hue<br>
+tomorrow's heights, to tomorrow's life<br>
+i'll walk in step beside you<br>
+so, stay true<br>
+thaw wintеr's rime anew<br>
+woven mеmories your boon<br>
+and like a melody, sing a song of reverie
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔗 Мои ссылки:
+
+[straw page](https://tomorrowsdream.straw.page) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [ata book](https://tomorrowsdream.atabook.org/)
+
+</div>
