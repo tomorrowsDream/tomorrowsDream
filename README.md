@@ -1,6 +1,6 @@
 <div align="center">
 
-rιppℓeა of the pαაt reverιe
+꒰ ᧔ ◟ $\color{#D6AFC4}{\textsf{rιppℓeა of the pαაt reverιe}}$ 　♡　᧓ ꒱
 
 oh, აtαy true<br>
 blossoო αs sprιng renewა<br>
@@ -10,13 +10,19 @@ toოorroω'ა heιghtა, to toოorroω'ა lιfe<br>
 აo, აtαy true<br>
 thαω ωιntеr's rιme αneω<br>
 ωoven ოeოorιeა your boon<br>
-αnd lιke α ოeℓody, აιng a აong of reverιe
+αnd ℓιke α ოeℓody, აιng a აong of reverιe
 
-<img width="498" height="281" alt="518bee633dc68f1351b92dda304f8db1" src="https://github.com/user-attachments/assets/66c5c356-ab5e-4801-9cae-6c847f32322a" />
+<img width="1198" height="509" alt="fc75a4672aa602c03a1b6437840c0ad1" src="https://github.com/user-attachments/assets/e8849982-ad68-4b4d-a25b-9982c9bc89e1" />
+
+⠀⣠⡶⠶⣦⡀⠀⠀⢠⣤⡄⠀⠀⠀⠀⢀⣤⡴⠶⠶⠶⣦⣄⡀⠀⠀⢀⣴⣤⢀⣤⡶⠶⢦⡄⠀⠀⣠⣤⡀⠀⠀⠀⠀⣀⣤⠶⠒⠒⠶⣤⡀⠀<br>
+⣼⠏⠀⣿⣶⡷⠀⠀⢺⣎⣋⣀⣠⣤⠾⣿⠋⠀⠀⠀⠀⠀⠈⠛⢷⣄⢺⡱⠟⣽⠏⠀⣾⣦⣿⠀⠀⠻⣭⣋⣠⣤⣴⣾⠋⠀⠀⠀⠀⠀⠈⢻⡆<br>
+⢹⡆⠀⠉⠉⠁⠀⠀⠀⢈⣩⡿⡿⠡⡐⣯⠀⢰⣿⣿⣆⠀⣠⡶⠶⠾⠿⣷⣄⣹⡄⠀⠉⠙⠁⠀⠀⠀⣀⣴⠟⠋⢹⠁⣄⠀⠀⣼⣿⣳⠀⢈⡿<br>
+⠀⠛⢶⣤⣀⣀⣠⣴⠶⠛⠁⠀⢳⣾⠇⠻⣧⣄⣉⣼⠏⠀⢿⡶⠃⠀⠀⠀⠉⠛⢿⣦⣤⣤⣤⣴⠶⠛⠉⠀⠀⠀⠘⠷⠾⠃⠀⠹⢦⣥⣴⠾⠁<br>
+⠀⠀⠀⠀⠉⠁⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
 
 ---
 
-### links:
+### .　︵︵ 　ℓιnkა 　　꒱   ۪   ࣪　.
 
 [straw page](https://tomorrowsdream.straw.page) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [ata book](https://tomorrowsdream.atabook.org/)
 
