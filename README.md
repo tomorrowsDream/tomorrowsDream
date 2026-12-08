@@ -1,16 +1,18 @@
 <div align="center">
 
-ripples of the past reverie
+rιppℓeა of the pαაt reverιe
 
-oh, stay true<br>
-blossom as spring renews<br>
-dream in colors, every hue<br>
-tomorrow's heights, to tomorrow's life<br>
-i'll walk in step beside you<br>
-so, stay true<br>
-thaw wintеr's rime anew<br>
-woven mеmories your boon<br>
-and like a melody, sing a song of reverie
+oh, აtαy true<br>
+blossoო αs sprιng renewა<br>
+dreαო ιn coℓorა, every hue<br>
+toოorroω'ა heιghtა, to toოorroω'ა lιfe<br>
+ι'ℓℓ ωαℓk ιn აtep beაide you<br>
+აo, აtαy true<br>
+thαω ωιntеr's rιme αneω<br>
+ωoven ოeოorιeა your boon<br>
+αnd lιke α ოeℓody, აιng a აong of reverιe
+
+<img width="498" height="281" alt="518bee633dc68f1351b92dda304f8db1" src="https://github.com/user-attachments/assets/66c5c356-ab5e-4801-9cae-6c847f32322a" />
 
 ---
 
