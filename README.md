@@ -20,6 +20,11 @@ thαω ωιntеr's rιme αneω<br>
 ⠀⠛⢶⣤⣀⣀⣠⣴⠶⠛⠁⠀⢳⣾⠇⠻⣧⣄⣉⣼⠏⠀⢿⡶⠃⠀⠀⠀⠉⠛⢿⣦⣤⣤⣤⣴⠶⠛⠉⠀⠀⠀⠘⠷⠾⠃⠀⠹⢦⣥⣴⠾⠁<br>
 ⠀⠀⠀⠀⠉⠁⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
 
+
+[<img width="500" height="500" alt="IMG_3510" src="https://github.com/user-attachments/assets/6c74987a-5db1-4bd9-8cdc-ec5cc7bbc798" />](https://open.spotify.com/track/6efouvscdEILOB0bpJB8GM?si=95eb9b0b681745c6)
+
+
+
 ---
 
 ### .　︵︵ 　ℓιnkა 　　꒱   ۪   ࣪　.
