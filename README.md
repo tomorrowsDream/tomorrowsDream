@@ -1,6 +1,6 @@
 <div align="center">
 
-꒰ ᧔ ◟ $\color{#D6AFC4}{\textsf{rιppℓeა of the pαაt reverιe}}$ 　♡　᧓ ꒱
+꒰ ᧔ ◟ rιppℓeა of the pαაt reverιe 　♡　᧓ ꒱
 
 oh, აtαy true<br>
 blossoო αs sprιng renewა<br>
