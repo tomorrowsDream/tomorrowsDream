@@ -14,7 +14,7 @@ and like a melody, sing a song of reverie
 
 ---
 
-### 🔗 Мои ссылки:
+### links:
 
 [straw page](https://tomorrowsdream.straw.page) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [ata book](https://tomorrowsdream.atabook.org/)
 
